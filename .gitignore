@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+replay/
+.idea/
+.vscode/
+.DS_Store
